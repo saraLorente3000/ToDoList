@@ -1,21 +1,13 @@
-//
-//  ContentView.swift
-//  ToDoList
-//
-//  Created by Sara Lorente on 24/10/25.
-//
-
+import SwiftData
 import SwiftUI
 
 struct ContentView: View {
+    @EnvironmentObject var coordinator: Coordinator
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        Group {
+            coordinator.makeTaskView()
         }
-        .padding()
     }
 }
 

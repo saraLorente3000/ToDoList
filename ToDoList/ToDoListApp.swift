@@ -1,17 +1,12 @@
-//
-//  ToDoListApp.swift
-//  ToDoList
-//
-//  Created by Sara Lorente on 24/10/25.
-//
-
+import SwiftData
 import SwiftUI
 
 @main
 struct ToDoListApp: App {
+   
     var body: some Scene {
         WindowGroup {
-            ContentView()
-        }
+            RootView()
+        }.modelContainer(for: [TaskModel.self])
     }
 }

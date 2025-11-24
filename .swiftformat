@@ -1,0 +1,15 @@
+# .swiftformat
+
+--indent 4
+--allman false
+--semicolons ignore
+--commas always
+--wraparguments before-first
+--wrapcollections before-first
+--maxwidth 130
+--smarttabs true
+--self insert
+--trimwhitespace always
+--closurevoid remove
+--ranges spaced
+--stripunusedargs closure-only
